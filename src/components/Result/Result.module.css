@@ -1,0 +1,12 @@
+.result {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  .resultHighlight {
+    font-weight: 700;
+    font-size: 30px;
+  }
+}
